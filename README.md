@@ -1,0 +1,2 @@
+# MetodeKomputasi
+yey yuy
